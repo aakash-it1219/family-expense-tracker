@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0f766e"/>
+  <!-- house -->
+  <path d="M256 104 92 236h44v156h240V236h44z" fill="#ffffff"/>
+  <!-- rupee/coin -->
+  <circle cx="256" cy="304" r="64" fill="#f59e0b"/>
+  <path d="M228 270h56M228 292h56M240 270c40 0 40 44 0 44h-8l44 38" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
